@@ -67,7 +67,7 @@
       "final_url": "https://www.apple.com/ie/macbook-pro/liquid-retina-xdr-display/specs/",
       "title": "MacBook Pro with Liquid Retina XDR Display - Technical Specifications - Apple (IE)",
       "saved_file": "apple_mac_extraction/technical_specs_html/macbook-pro_liquid-retina-xdr-display.html",
-      "bytes": 341587
+      "bytes": 344201
     },
     {
       "label": "Tech specs",
@@ -76,7 +76,7 @@
       "final_url": "https://www.apple.com/ie/macbook-pro/proled-xdr-display/specs/",
       "title": "MacBook Pro with PROLED XDR Display - Technical Specifications - Apple (IE)",
       "saved_file": "apple_mac_extraction/technical_specs_html/macbook-pro_proled-xdr-display.html",
-      "bytes": 338856
+      "bytes": 341316
     },
     {
       "label": "Tech specs",
@@ -112,7 +112,7 @@
       "final_url": "https://support.apple.com/en-ie/126321",
       "title": "MacBook Air (15-inch, M5) - Tech Specs - Apple Support (IE)",
       "saved_file": "apple_mac_extraction/technical_specs_html/126321.html",
-      "bytes": 147872
+      "bytes": 148905
     },
     {
       "label": "Tech Specs for MacBook Air (13-inch, M5)",
@@ -121,7 +121,7 @@
       "final_url": "https://support.apple.com/en-ie/126320",
       "title": "MacBook Air (13-inch, M5) - Tech Specs - Apple Support (IE)",
       "saved_file": "apple_mac_extraction/technical_specs_html/126320.html",
-      "bytes": 149406
+      "bytes": 149477
     },
     {
       "label": "Tech Specs for MacBook Air (15-inch, M4, 2025)",
@@ -409,7 +409,7 @@
       "final_url": "https://support.apple.com/en-ie/117736",
       "title": "MacBook Pro (14-inch, M3 Pro or M3 Max, Nov 2023) - Tech Specs - Apple Support (IE)",
       "saved_file": "apple_mac_extraction/technical_specs_html/117736.html",
-      "bytes": 154456
+      "bytes": 155177
     },
     {
       "label": "Tech Specs for MacBook Pro (16-inch, Nov 2023)",
@@ -418,7 +418,7 @@
       "final_url": "https://support.apple.com/en-ie/117737",
       "title": "MacBook Pro (16-inch, Nov 2023) - Tech Specs - Apple Support (IE)",
       "saved_file": "apple_mac_extraction/technical_specs_html/117737.html",
-      "bytes": 153887
+      "bytes": 154662
     },
     {
       "label": "Tech Specs for MacBook Pro (14-inch, 2023)",
@@ -1129,7 +1129,7 @@
       "final_url": "https://support.apple.com/en-ie/111837",
       "title": "Mac mini (2023) - Tech Specs - Apple Support (IE)",
       "saved_file": "apple_mac_extraction/technical_specs_html/111837.html",
-      "bytes": 145915
+      "bytes": 146949
     },
     {
       "label": "Tech Specs for Mac mini (M1, 2020)",
@@ -1228,7 +1228,7 @@
       "final_url": "https://support.apple.com/en-ie/111835",
       "title": "Mac Studio (2023) - Tech Specs - Apple Support (IE)",
       "saved_file": "apple_mac_extraction/technical_specs_html/111835.html",
-      "bytes": 146577
+      "bytes": 148793
     },
     {
       "label": "Tech specs for Mac Studio (2022)",
@@ -1246,7 +1246,7 @@
       "final_url": "https://support.apple.com/en-ie/111343",
       "title": "Mac Pro (2023) - Tech Specs - Apple Support (IE)",
       "saved_file": "apple_mac_extraction/technical_specs_html/111343.html",
-      "bytes": 144703
+      "bytes": 146237
     },
     {
       "label": "Tech Specs for Mac Pro (2019)",

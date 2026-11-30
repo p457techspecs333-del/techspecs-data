@@ -1059,7 +1059,7 @@
       "model": "Mac Studio (2023)",
       "path": "data/apple/mac/mac-studio/mac-studio-2023.json",
       "source_url": "https://support.apple.com/en-ie/111835",
-      "section_count": 17,
+      "section_count": 18,
       "year": 2023
     },
     {
@@ -1075,7 +1075,7 @@
       "model": "Mac Pro (2023)",
       "path": "data/apple/mac/mac-pro/mac-pro-2023.json",
       "source_url": "https://support.apple.com/en-ie/111343",
-      "section_count": 20,
+      "section_count": 21,
       "year": 2023
     },
     {
