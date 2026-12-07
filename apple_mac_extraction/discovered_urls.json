@@ -49,7 +49,7 @@
       "final_url": "https://www.apple.com/ie/macbook-neo/specs/",
       "title": "MacBook Neo - Tech Specs - Apple (IE)",
       "saved_file": "apple_mac_extraction/technical_specs_html/macbook-neo.html",
-      "bytes": 204484
+      "bytes": 204533
     },
     {
       "label": "Tech specs",
@@ -58,7 +58,7 @@
       "final_url": "https://www.apple.com/ie/macbook-air/specs/",
       "title": "MacBook Air - Tech Specs - Apple (IE)",
       "saved_file": "apple_mac_extraction/technical_specs_html/macbook-air.html",
-      "bytes": 307873
+      "bytes": 307922
     },
     {
       "label": "Tech specs",
@@ -67,7 +67,7 @@
       "final_url": "https://www.apple.com/ie/macbook-pro/liquid-retina-xdr-display/specs/",
       "title": "MacBook Pro with Liquid Retina XDR Display - Technical Specifications - Apple (IE)",
       "saved_file": "apple_mac_extraction/technical_specs_html/macbook-pro_liquid-retina-xdr-display.html",
-      "bytes": 344201
+      "bytes": 347082
     },
     {
       "label": "Tech specs",
@@ -76,7 +76,7 @@
       "final_url": "https://www.apple.com/ie/macbook-pro/proled-xdr-display/specs/",
       "title": "MacBook Pro with PROLED XDR Display - Technical Specifications - Apple (IE)",
       "saved_file": "apple_mac_extraction/technical_specs_html/macbook-pro_proled-xdr-display.html",
-      "bytes": 341316
+      "bytes": 344029
     },
     {
       "label": "Tech specs",
@@ -85,7 +85,7 @@
       "final_url": "https://www.apple.com/ie/imac/specs/",
       "title": "iMac - Technical Specifications - Apple (IE)",
       "saved_file": "apple_mac_extraction/technical_specs_html/imac.html",
-      "bytes": 212489
+      "bytes": 212538
     },
     {
       "label": "Tech specs",
@@ -94,7 +94,7 @@
       "final_url": "https://www.apple.com/ie/mac-mini/specs/",
       "title": "Mac mini - Technical Specifications - Apple (IE)",
       "saved_file": "apple_mac_extraction/technical_specs_html/mac-mini.html",
-      "bytes": 212268
+      "bytes": 212317
     },
     {
       "label": "Tech specs",
@@ -103,7 +103,7 @@
       "final_url": "https://www.apple.com/ie/mac-studio/specs/",
       "title": "Mac Studio - Technical Specifications - Apple (IE)",
       "saved_file": "apple_mac_extraction/technical_specs_html/mac-studio.html",
-      "bytes": 199106
+      "bytes": 199155
     },
     {
       "label": "Tech Specs for MacBook Air (15-inch, M5)",
@@ -832,7 +832,7 @@
       "final_url": "https://support.apple.com/en-ie/148299",
       "title": "iMac (24-inch, M6, Four ports) - Tech Specs - Apple Support (IE)",
       "saved_file": "apple_mac_extraction/technical_specs_html/148299.html",
-      "bytes": 142721
+      "bytes": 142844
     },
     {
       "label": "Tech Specs for iMac (24-inch, M6, Two ports)",
@@ -841,7 +841,7 @@
       "final_url": "https://support.apple.com/en-ie/148298",
       "title": "iMac (24-inch, M6, Two ports) - Tech Specs - Apple Support (IE)",
       "saved_file": "apple_mac_extraction/technical_specs_html/148298.html",
-      "bytes": 142024
+      "bytes": 142147
     },
     {
       "label": "Tech Specs for iMac (24-inch, 2024, Four ports)",

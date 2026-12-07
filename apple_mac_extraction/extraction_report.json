@@ -1,5 +1,5 @@
 {
-  "started_utc": "2026-11-30T06:41:39.027216+00:00",
+  "started_utc": "2026-12-07T06:42:44.849640+00:00",
   "sources": [
     {
       "requested_url": "https://www.apple.com/ie/mac/compare/",
@@ -7,7 +7,7 @@
       "status": 200,
       "title": "Mac - Compare Models - Apple (IE)",
       "saved_file": "apple_mac_extraction/original_html/mac_compare.html",
-      "bytes": 1309647
+      "bytes": 1307499
     },
     {
       "requested_url": "https://support.apple.com/en-ie/102869",
@@ -39,7 +39,7 @@
       "status": 200,
       "title": "Identify your iMac model - Apple Support (IE)",
       "saved_file": "apple_mac_extraction/original_html/imac.html",
-      "bytes": 154765
+      "bytes": 154777
     },
     {
       "requested_url": "https://support.apple.com/en-ie/102852",
@@ -71,7 +71,7 @@
       "status": 200,
       "title": "MacBook Neo - Tech Specs - Apple (IE)",
       "saved_file": "apple_mac_extraction/technical_specs_html/macbook-neo.html",
-      "bytes": 204484
+      "bytes": 204533
     },
     {
       "requested_url": "https://www.apple.com/ie/macbook-air/specs/",
@@ -79,7 +79,7 @@
       "status": 200,
       "title": "MacBook Air - Tech Specs - Apple (IE)",
       "saved_file": "apple_mac_extraction/technical_specs_html/macbook-air.html",
-      "bytes": 307873
+      "bytes": 307922
     },
     {
       "requested_url": "https://www.apple.com/ie/macbook-pro/liquid-retina-xdr-display/specs/",
@@ -87,7 +87,7 @@
       "status": 200,
       "title": "MacBook Pro with Liquid Retina XDR Display - Technical Specifications - Apple (IE)",
       "saved_file": "apple_mac_extraction/technical_specs_html/macbook-pro_liquid-retina-xdr-display.html",
-      "bytes": 344201
+      "bytes": 347082
     },
     {
       "requested_url": "https://www.apple.com/ie/macbook-pro/proled-xdr-display/specs/",
@@ -95,7 +95,7 @@
       "status": 200,
       "title": "MacBook Pro with PROLED XDR Display - Technical Specifications - Apple (IE)",
       "saved_file": "apple_mac_extraction/technical_specs_html/macbook-pro_proled-xdr-display.html",
-      "bytes": 341316
+      "bytes": 344029
     },
     {
       "requested_url": "https://www.apple.com/ie/imac/specs/",
@@ -103,7 +103,7 @@
       "status": 200,
       "title": "iMac - Technical Specifications - Apple (IE)",
       "saved_file": "apple_mac_extraction/technical_specs_html/imac.html",
-      "bytes": 212489
+      "bytes": 212538
     },
     {
       "requested_url": "https://www.apple.com/ie/mac-mini/specs/",
@@ -111,7 +111,7 @@
       "status": 200,
       "title": "Mac mini - Technical Specifications - Apple (IE)",
       "saved_file": "apple_mac_extraction/technical_specs_html/mac-mini.html",
-      "bytes": 212268
+      "bytes": 212317
     },
     {
       "requested_url": "https://www.apple.com/ie/mac-studio/specs/",
@@ -119,7 +119,7 @@
       "status": 200,
       "title": "Mac Studio - Technical Specifications - Apple (IE)",
       "saved_file": "apple_mac_extraction/technical_specs_html/mac-studio.html",
-      "bytes": 199106
+      "bytes": 199155
     },
     {
       "requested_url": "https://support.apple.com/en-ie/126321",
@@ -767,7 +767,7 @@
       "status": 200,
       "title": "iMac (24-inch, M6, Four ports) - Tech Specs - Apple Support (IE)",
       "saved_file": "apple_mac_extraction/technical_specs_html/148299.html",
-      "bytes": 142721
+      "bytes": 142844
     },
     {
       "requested_url": "https://support.apple.com/en-ie/148298",
@@ -775,7 +775,7 @@
       "status": 200,
       "title": "iMac (24-inch, M6, Two ports) - Tech Specs - Apple Support (IE)",
       "saved_file": "apple_mac_extraction/technical_specs_html/148298.html",
-      "bytes": 142024
+      "bytes": 142147
     },
     {
       "requested_url": "https://support.apple.com/en-ie/121557",
@@ -1194,7 +1194,7 @@
       "final_url": "https://www.apple.com/ie/mac/compare/",
       "title": "Mac - Compare Models - Apple (IE)",
       "saved_file": "apple_mac_extraction/original_html/mac_compare.html",
-      "bytes": 1309647,
+      "bytes": 1307499,
       "discovered_links": [
         {
           "label": "Tech specs",
@@ -1585,7 +1585,7 @@
       "final_url": "https://support.apple.com/en-ie/108054",
       "title": "Identify your iMac model - Apple Support (IE)",
       "saved_file": "apple_mac_extraction/original_html/imac.html",
-      "bytes": 154765,
+      "bytes": 154777,
       "discovered_links": [
         {
           "label": "Tech Specs for iMac (24-inch, M6, Four ports)",
@@ -1843,7 +1843,7 @@
       "final_url": "https://www.apple.com/ie/macbook-neo/specs/",
       "title": "MacBook Neo - Tech Specs - Apple (IE)",
       "saved_file": "apple_mac_extraction/technical_specs_html/macbook-neo.html",
-      "bytes": 204484
+      "bytes": 204533
     },
     {
       "label": "Tech specs",
@@ -1852,7 +1852,7 @@
       "final_url": "https://www.apple.com/ie/macbook-air/specs/",
       "title": "MacBook Air - Tech Specs - Apple (IE)",
       "saved_file": "apple_mac_extraction/technical_specs_html/macbook-air.html",
-      "bytes": 307873
+      "bytes": 307922
     },
     {
       "label": "Tech specs",
@@ -1861,7 +1861,7 @@
       "final_url": "https://www.apple.com/ie/macbook-pro/liquid-retina-xdr-display/specs/",
       "title": "MacBook Pro with Liquid Retina XDR Display - Technical Specifications - Apple (IE)",
       "saved_file": "apple_mac_extraction/technical_specs_html/macbook-pro_liquid-retina-xdr-display.html",
-      "bytes": 344201
+      "bytes": 347082
     },
     {
       "label": "Tech specs",
@@ -1870,7 +1870,7 @@
       "final_url": "https://www.apple.com/ie/macbook-pro/proled-xdr-display/specs/",
       "title": "MacBook Pro with PROLED XDR Display - Technical Specifications - Apple (IE)",
       "saved_file": "apple_mac_extraction/technical_specs_html/macbook-pro_proled-xdr-display.html",
-      "bytes": 341316
+      "bytes": 344029
     },
     {
       "label": "Tech specs",
@@ -1879,7 +1879,7 @@
       "final_url": "https://www.apple.com/ie/imac/specs/",
       "title": "iMac - Technical Specifications - Apple (IE)",
       "saved_file": "apple_mac_extraction/technical_specs_html/imac.html",
-      "bytes": 212489
+      "bytes": 212538
     },
     {
       "label": "Tech specs",
@@ -1888,7 +1888,7 @@
       "final_url": "https://www.apple.com/ie/mac-mini/specs/",
       "title": "Mac mini - Technical Specifications - Apple (IE)",
       "saved_file": "apple_mac_extraction/technical_specs_html/mac-mini.html",
-      "bytes": 212268
+      "bytes": 212317
     },
     {
       "label": "Tech specs",
@@ -1897,7 +1897,7 @@
       "final_url": "https://www.apple.com/ie/mac-studio/specs/",
       "title": "Mac Studio - Technical Specifications - Apple (IE)",
       "saved_file": "apple_mac_extraction/technical_specs_html/mac-studio.html",
-      "bytes": 199106
+      "bytes": 199155
     },
     {
       "label": "Tech Specs for MacBook Air (15-inch, M5)",
@@ -2626,7 +2626,7 @@
       "final_url": "https://support.apple.com/en-ie/148299",
       "title": "iMac (24-inch, M6, Four ports) - Tech Specs - Apple Support (IE)",
       "saved_file": "apple_mac_extraction/technical_specs_html/148299.html",
-      "bytes": 142721
+      "bytes": 142844
     },
     {
       "label": "Tech Specs for iMac (24-inch, M6, Two ports)",
@@ -2635,7 +2635,7 @@
       "final_url": "https://support.apple.com/en-ie/148298",
       "title": "iMac (24-inch, M6, Two ports) - Tech Specs - Apple Support (IE)",
       "saved_file": "apple_mac_extraction/technical_specs_html/148298.html",
-      "bytes": 142024
+      "bytes": 142147
     },
     {
       "label": "Tech Specs for iMac (24-inch, 2024, Four ports)",
@@ -3104,7 +3104,7 @@
     "A successful index scrape is not proof that every historic model has been captured.",
     "Only explicitly labelled Tech Specs links are followed; unrelated numeric support links are excluded."
   ],
-  "finished_utc": "2026-11-30T06:45:40.709778+00:00",
+  "finished_utc": "2026-12-07T06:46:55.454066+00:00",
   "summary": {
     "index_pages_requested": 8,
     "index_pages_saved": 8,
