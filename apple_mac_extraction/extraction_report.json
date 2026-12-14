@@ -1,5 +1,5 @@
 {
-  "started_utc": "2026-12-07T06:42:44.849640+00:00",
+  "started_utc": "2026-12-14T22:59:36.863384+00:00",
   "sources": [
     {
       "requested_url": "https://www.apple.com/ie/mac/compare/",
@@ -7,7 +7,7 @@
       "status": 200,
       "title": "Mac - Compare Models - Apple (IE)",
       "saved_file": "apple_mac_extraction/original_html/mac_compare.html",
-      "bytes": 1307499
+      "bytes": 1307547
     },
     {
       "requested_url": "https://support.apple.com/en-ie/102869",
@@ -127,7 +127,7 @@
       "status": 200,
       "title": "MacBook Air (15-inch, M5) - Tech Specs - Apple Support (IE)",
       "saved_file": "apple_mac_extraction/technical_specs_html/126321.html",
-      "bytes": 148905
+      "bytes": 149028
     },
     {
       "requested_url": "https://support.apple.com/en-ie/126320",
@@ -135,7 +135,7 @@
       "status": 200,
       "title": "MacBook Air (13-inch, M5) - Tech Specs - Apple Support (IE)",
       "saved_file": "apple_mac_extraction/technical_specs_html/126320.html",
-      "bytes": 149477
+      "bytes": 149600
     },
     {
       "requested_url": "https://support.apple.com/en-ie/122210",
@@ -229,9 +229,9 @@
       "requested_url": "https://support.apple.com/en-ie/111956",
       "final_url": "https://support.apple.com/en-ie/111956",
       "status": 200,
-      "title": "MacBook Air (13-inch, Early 2015) - Technical Specifications - Apple Support (IE)",
+      "title": "MacBook Air (13-inch, Early 2015) - Tech Specs - Apple Support (IE)",
       "saved_file": "apple_mac_extraction/technical_specs_html/111956.html",
-      "bytes": 123428
+      "bytes": 122755
     },
     {
       "requested_url": "https://support.apple.com/en-ie/112441",
@@ -335,7 +335,7 @@
       "status": 200,
       "title": "MacBook Pro (14-inch, M5 Pro or M5 Max) - Tech Specs - Apple Support (IE)",
       "saved_file": "apple_mac_extraction/technical_specs_html/126318.html",
-      "bytes": 158577
+      "bytes": 158700
     },
     {
       "requested_url": "https://support.apple.com/en-ie/126319",
@@ -343,7 +343,7 @@
       "status": 200,
       "title": "MacBook Pro (16-inch, M5 Pro or M5 Max) - Tech Specs - Apple Support (IE)",
       "saved_file": "apple_mac_extraction/technical_specs_html/126319.html",
-      "bytes": 156411
+      "bytes": 156534
     },
     {
       "requested_url": "https://support.apple.com/en-ie/125405",
@@ -621,9 +621,9 @@
       "requested_url": "https://support.apple.com/en-ie/118466",
       "final_url": "https://support.apple.com/en-ie/118466",
       "status": 200,
-      "title": "MacBook Pro (Retina, 13-inch, Early 2013) - Technical Specifications - Apple Support (IE)",
+      "title": "MacBook Pro (Retina, 13-inch, Early 2013) - Tech Specs - Apple Support (IE)",
       "saved_file": "apple_mac_extraction/technical_specs_html/118466.html",
-      "bytes": 122926
+      "bytes": 122317
     },
     {
       "requested_url": "https://support.apple.com/en-ie/118463",
@@ -1015,7 +1015,7 @@
       "status": 200,
       "title": "Mac mini (M6 or M5 Pro) - Tech Specs - Apple Support (IE)",
       "saved_file": "apple_mac_extraction/technical_specs_html/128108.html",
-      "bytes": 149535
+      "bytes": 149658
     },
     {
       "requested_url": "https://support.apple.com/en-ie/121555",
@@ -1069,9 +1069,9 @@
       "requested_url": "https://support.apple.com/en-ie/112007",
       "final_url": "https://support.apple.com/en-ie/112007",
       "status": 200,
-      "title": "Mac mini (Mid 2011) - Technical Specifications - Apple Support (IE)",
+      "title": "Mac mini (Mid 2011) - Tech Specs - Apple Support (IE)",
       "saved_file": "apple_mac_extraction/technical_specs_html/112007.html",
-      "bytes": 122277
+      "bytes": 120884
     },
     {
       "requested_url": "https://support.apple.com/en-ie/112588",
@@ -1103,7 +1103,7 @@
       "status": 200,
       "title": "Mac Studio (M5 Max or M5 Ultra) - Tech Specs - Apple Support (IE)",
       "saved_file": "apple_mac_extraction/technical_specs_html/128107.html",
-      "bytes": 144357
+      "bytes": 144480
     },
     {
       "requested_url": "https://support.apple.com/en-ie/122211",
@@ -1194,7 +1194,7 @@
       "final_url": "https://www.apple.com/ie/mac/compare/",
       "title": "Mac - Compare Models - Apple (IE)",
       "saved_file": "apple_mac_extraction/original_html/mac_compare.html",
-      "bytes": 1307499,
+      "bytes": 1307547,
       "discovered_links": [
         {
           "label": "Tech specs",
@@ -1906,7 +1906,7 @@
       "final_url": "https://support.apple.com/en-ie/126321",
       "title": "MacBook Air (15-inch, M5) - Tech Specs - Apple Support (IE)",
       "saved_file": "apple_mac_extraction/technical_specs_html/126321.html",
-      "bytes": 148905
+      "bytes": 149028
     },
     {
       "label": "Tech Specs for MacBook Air (13-inch, M5)",
@@ -1915,7 +1915,7 @@
       "final_url": "https://support.apple.com/en-ie/126320",
       "title": "MacBook Air (13-inch, M5) - Tech Specs - Apple Support (IE)",
       "saved_file": "apple_mac_extraction/technical_specs_html/126320.html",
-      "bytes": 149477
+      "bytes": 149600
     },
     {
       "label": "Tech Specs for MacBook Air (15-inch, M4, 2025)",
@@ -2021,9 +2021,9 @@
       "requested_url": "https://support.apple.com/en-ie/111956",
       "status": 200,
       "final_url": "https://support.apple.com/en-ie/111956",
-      "title": "MacBook Air (13-inch, Early 2015) - Technical Specifications - Apple Support (IE)",
+      "title": "MacBook Air (13-inch, Early 2015) - Tech Specs - Apple Support (IE)",
       "saved_file": "apple_mac_extraction/technical_specs_html/111956.html",
-      "bytes": 123428
+      "bytes": 122755
     },
     {
       "label": "Tech Specs for MacBook Air (11-inch, Early 2015)",
@@ -2140,7 +2140,7 @@
       "final_url": "https://support.apple.com/en-ie/126318",
       "title": "MacBook Pro (14-inch, M5 Pro or M5 Max) - Tech Specs - Apple Support (IE)",
       "saved_file": "apple_mac_extraction/technical_specs_html/126318.html",
-      "bytes": 158577
+      "bytes": 158700
     },
     {
       "label": "Tech Specs for MacBook Pro (16-inch, M5 Pro or M5 Max)",
@@ -2149,7 +2149,7 @@
       "final_url": "https://support.apple.com/en-ie/126319",
       "title": "MacBook Pro (16-inch, M5 Pro or M5 Max) - Tech Specs - Apple Support (IE)",
       "saved_file": "apple_mac_extraction/technical_specs_html/126319.html",
-      "bytes": 156411
+      "bytes": 156534
     },
     {
       "label": "Tech Specs for MacBook Pro (14-inch, M5)",
@@ -2462,9 +2462,9 @@
       "requested_url": "https://support.apple.com/en-ie/118466",
       "status": 200,
       "final_url": "https://support.apple.com/en-ie/118466",
-      "title": "MacBook Pro (Retina, 13-inch, Early 2013) - Technical Specifications - Apple Support (IE)",
+      "title": "MacBook Pro (Retina, 13-inch, Early 2013) - Tech Specs - Apple Support (IE)",
       "saved_file": "apple_mac_extraction/technical_specs_html/118466.html",
-      "bytes": 122926
+      "bytes": 122317
     },
     {
       "label": "Tech Specs for MacBook Pro (Retina, 13-inch, Late 2012)",
@@ -2905,7 +2905,7 @@
       "final_url": "https://support.apple.com/en-ie/128108",
       "title": "Mac mini (M6 or M5 Pro) - Tech Specs - Apple Support (IE)",
       "saved_file": "apple_mac_extraction/technical_specs_html/128108.html",
-      "bytes": 149535
+      "bytes": 149658
     },
     {
       "label": "Tech Specs for Mac mini (2024)",
@@ -2966,9 +2966,9 @@
       "requested_url": "https://support.apple.com/en-ie/112007",
       "status": 200,
       "final_url": "https://support.apple.com/en-ie/112007",
-      "title": "Mac mini (Mid 2011) - Technical Specifications - Apple Support (IE)",
+      "title": "Mac mini (Mid 2011) - Tech Specs - Apple Support (IE)",
       "saved_file": "apple_mac_extraction/technical_specs_html/112007.html",
-      "bytes": 122277
+      "bytes": 120884
     },
     {
       "label": "Tech Specs for Mac mini (Mid 2010)",
@@ -3004,7 +3004,7 @@
       "final_url": "https://support.apple.com/en-ie/128107",
       "title": "Mac Studio (M5 Max or M5 Ultra) - Tech Specs - Apple Support (IE)",
       "saved_file": "apple_mac_extraction/technical_specs_html/128107.html",
-      "bytes": 144357
+      "bytes": 144480
     },
     {
       "label": "Tech Specs for Mac Studio (2025)",
@@ -3104,7 +3104,7 @@
     "A successful index scrape is not proof that every historic model has been captured.",
     "Only explicitly labelled Tech Specs links are followed; unrelated numeric support links are excluded."
   ],
-  "finished_utc": "2026-12-07T06:46:55.454066+00:00",
+  "finished_utc": "2026-12-14T23:03:50.277271+00:00",
   "summary": {
     "index_pages_requested": 8,
     "index_pages_saved": 8,

@@ -168,10 +168,10 @@
     },
     {
       "family": "MacBook Air",
-      "model": "MacBook Air (13-inch, Early 2015) - Technical Specifications",
-      "path": "data/apple/mac/macbook-air/macbook-air-13-inch-early-2015-technical-specifications.json",
+      "model": "MacBook Air (13-inch, Early 2015)",
+      "path": "data/apple/mac/macbook-air/macbook-air-13-inch-early-2015.json",
       "source_url": "https://support.apple.com/en-ie/111956",
-      "section_count": 22,
+      "section_count": 21,
       "year": 2015
     },
     {
@@ -560,10 +560,10 @@
     },
     {
       "family": "MacBook Pro",
-      "model": "MacBook Pro (Retina, 13-inch, Early 2013) - Technical Specifications",
-      "path": "data/apple/mac/macbook-pro/macbook-pro-retina-13-inch-early-2013-technical-specifications.json",
+      "model": "MacBook Pro (Retina, 13-inch, Early 2013)",
+      "path": "data/apple/mac/macbook-pro/macbook-pro-retina-13-inch-early-2013.json",
       "source_url": "https://support.apple.com/en-ie/118466",
-      "section_count": 20,
+      "section_count": 19,
       "year": 2013
     },
     {
@@ -1008,8 +1008,8 @@
     },
     {
       "family": "Mac mini",
-      "model": "Mac mini (Mid 2011) - Technical Specifications",
-      "path": "data/apple/mac/mac-mini/mac-mini-mid-2011-technical-specifications.json",
+      "model": "Mac mini (Mid 2011)",
+      "path": "data/apple/mac/mac-mini/mac-mini-mid-2011.json",
       "source_url": "https://support.apple.com/en-ie/112007",
       "section_count": 3,
       "year": 2011
